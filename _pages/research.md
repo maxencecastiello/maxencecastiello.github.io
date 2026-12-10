@@ -17,7 +17,7 @@ This paper provides microeconomic evidence on the effect of radio exposure on la
 </div>
 
 <div style="margin-bottom: 2em;">
-<strong>Voices of the Republic: Regional Newspapers in France During the Third Republic (1871–1914)</strong>, with Maxime Chabriel<br>
+<strong>Local Newspapers in Third Republic France: Two Harmonized Datasets, 1870-1914</strong>, with Maxime Chabriel<br>
 <a href="/files/castiello_chabriel_newspapers.pdf">[Paper]</a>
 <details>
 <summary>Abstract</summary>
