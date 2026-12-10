@@ -38,13 +38,13 @@ We provide microeconomic evidence on the effect of railroad infrastructure on lo
 ## Work in progress
 
 <div style="margin-bottom: 2em;">
-<strong>Local News, Voting, and Political Accountability: Evidence from the Roll-out of France 3 Morning Shows</strong>, with <Basile Blanc<br>
+<strong>Local News, Voting, and Political Accountability: Evidence from the Roll-out of France 3 Morning Shows</strong>, with Basile Blanc<br>
 </div>
 
 <div style="margin-bottom: 2em;">
-<strong>Airtime Regulation, Media Coverage and Elections: Evidence from France</strong>, with <Coralie Hirschi<br>
+<strong>Airtime Regulation, Media Coverage and Elections: Evidence from France</strong>, with Coralie Hirschi<br>
 </div>
 
 <div style="margin-bottom: 2em;">
-<strong>Remembrance and Reconciliation</strong>, with <Jean Lacroix<br>
+<strong>Remembrance and Reconciliation</strong>, with Jean Lacroix<br>
 </div>
