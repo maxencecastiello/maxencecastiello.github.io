@@ -17,6 +17,16 @@ This paper provides microeconomic evidence on the effect of radio exposure on la
 </div>
 
 <div style="margin-bottom: 2em;">
+<strong>Voices of the Republic: Regional Newspapers in France During the Third Republic (1871–1914)</strong>, with Maxime Chabriel<br>
+<a href="/files/castiello_chabriel_newspapers.pdf">[Paper]</a>
+<details>
+<summary>Abstract</summary>
+This article introduces the construction and content of three complementary databases on historical French regional newspapers during the early phase of the Third Republic (1871–1914). Despite the central role of local newspapers in shaping politics during this period, systematic data on the structure and evolution of the French press has been lacking. We construct panel datasets of regional newspaper titles, drawing on (i) a searchable online index of publications, (ii) annual press directories, and (iii) both sources. These sources provide detailed information on title, founding date, frequency, political leaning, circulation, price, names of key personnel and location at the municipality level. These novel databases open new avenues for research into the geography, institutional structure, and political economy of the French press at highly disaggregated levels. We present some insights into the potential applications underlying these databases, documenting the temporal dynamics and spatial disparities of the newspapers market and studying the relationship between local newspaper supply and electoral results.
+</details>
+</div>
+
+
+<div style="margin-bottom: 2em;">
 <strong>Railroad Expansion, Local Shocks and Individual Opportunities: Evidence from Nineteenth Century America</strong>, with Clément Bosquet<br>
 Draft and slides available upon request
 <details>
@@ -25,11 +35,16 @@ We provide microeconomic evidence on the effect of railroad infrastructure on lo
 </details>
 </div>
 
+## Work in progress
+
 <div style="margin-bottom: 2em;">
-<strong>Voices of the Republic: Regional Newspapers in France During the Third Republic (1871–1914)</strong>, with Maxime Chabriel<br>
-Draft and slides available upon request
-<details>
-<summary>Abstract</summary>
-This article introduces the construction and content of three complementary databases on historical French regional newspapers during the early phase of the Third Republic (1871–1914). Despite the central role of local newspapers in shaping politics during this period, systematic data on the structure and evolution of the French press has been lacking. We construct panel datasets of regional newspaper titles, drawing on (i) a searchable online index of publications, (ii) annual press directories, and (iii) both sources. These sources provide detailed information on title, founding date, frequency, political leaning, circulation, price, names of key personnel and location at the municipality level. These novel databases open new avenues for research into the geography, institutional structure, and political economy of the French press at highly disaggregated levels. We present some insights into the potential applications underlying these databases, documenting the temporal dynamics and spatial disparities of the newspapers market and studying the relationship between local newspaper supply and electoral results.
-</details>
+<strong>Local News, Voting, and Political Accountability: Evidence from the Roll-out of France 3 Morning Shows</strong>, with <Basile Blanc<br>
+</div>
+
+<div style="margin-bottom: 2em;">
+<strong>Airtime Regulation, Media Coverage and Elections: Evidence from France</strong>, with <Coralie Hirschi<br>
+</div>
+
+<div style="margin-bottom: 2em;">
+<strong>Remembrance and Reconciliation</strong>, with <Jean Lacroix<br>
 </div>
